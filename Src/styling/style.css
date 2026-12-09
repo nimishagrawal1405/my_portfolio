@@ -275,7 +275,8 @@ b { color: var(--text); font-weight: 600; }
 .phone--raised { margin-top: -2.5rem; }
 .phone__notch { position: absolute; top: 18px; left: 50%; width: 90px; height: 24px; margin-left: -45px; background: #000; border-radius: 20px; z-index: 3; }
 .phone__screen { width: 100%; height: 100%; border-radius: 32px; overflow: hidden; background: #111; position: relative; }
-.phone__screen iframe { width: 100%; height: 100%; border: 0; background: #fff; }
+.phone__screen:has(iframe) { padding-top: 40px; background: #000; }
+.phone__screen iframe { width: 100%; height: 100%; border: 0; background: #fff; border-radius: 0 0 32px 32px; }
 .phone__placeholder {
   position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem;
   background: linear-gradient(160deg, #3a1c0a, #120d0a 55%, #2b2206);
